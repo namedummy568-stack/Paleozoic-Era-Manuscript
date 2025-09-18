@@ -4,7 +4,7 @@ The Paleozoic Era, spanning from approximately 541 to 252 million years ago, was
 
 ## Cambrian Explosion
 
-The Cambrian Explosion, occurring around 541 million years ago, represents a geologically rapid period during which most major animal phyla appeared in the fossil record. This event led to the emergence of diverse body plans, including the first arthropods, mollusks, and chordates. Key innovations included the development of hard exoskeletons, complex eyes, and specialized appendages, facilitating new predatory and defensive strategies.
+The Cambrian Explosion, occurring around 541 million years ago, represents a geologically rapid period during which most major animal phyla appeared in the fossil record. This event led to the emergence of diverse body plans, including the first arthropods, mollusks, and chordates. Key innovations included the development of hard exoskeletons, complex eyes, and specialized appendages, facilitating new predatory and defensive strategies. Trilobites, a prominent group of marine arthropods, experienced a remarkable diversification during the Cambrian, evolving into numerous forms adapted to various ecological roles, from benthic scavengers to pelagic predators.
 
 ## Ordovician Radiation
 
@@ -12,4 +12,4 @@ Following the Cambrian Explosion, the Ordovician Period (485 to 443 million year
 
 ## Devonian Fish Evolution
 
-The Devonian Period (419 to 359 million years ago) is famously known as the "Age of Fishes" due to the remarkable diversification of fish species. This era saw the evolution of jawed fishes, including placoderms, cartilaginous fishes (sharks and rays), and bony fishes. Crucially, the Devonian also marked the appearance of lobe-finned fishes, which possessed fleshy, paired fins that would eventually evolve into the limbs of the first tetrapods, paving the way for vertebrate life on land.
+The Devonian Period (419 to 359 million years ago) is famously known as the "Age of Fishes" due to the remarkable diversification of fish species. This era saw the evolution of jawed fishes, including placoderms, cartilaginous fishes (sharks and rays), and bony fishes. A critical development in the Devonian was the emergence of lobe-finned fishes, whose robust, paired fins were evolutionary precursors to the limbs of early tetrapods, thereby facilitating the transition of vertebrates to terrestrial environments.
